@@ -10,8 +10,9 @@
 Official code implementation for paper "PathAgent: Toward Interpretable Analysis of Whole-slide Pathology Images via Large Language Model-based Agentic Reasoning"
 
 >Jingyun Chen, Linghan Cai, Zhikang Wang, Yi Huang, Songhan Jiang, Shenjin Huang, Hongpeng Wang, Yongbing Zhang
->
+
 ★ 2026.12.15 - A standardized WSI agent library: [SWAN](https://github.com/G14nTDo4/SWAN)
+
 ★ 2026.10.01 - Quick start pathology agent: [Awesome-Pathology-Agents](https://github.com/G14nTDo4/Awesome-Pathology-Agents)
 
 ## Overview
