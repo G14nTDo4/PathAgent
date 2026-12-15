@@ -11,9 +11,7 @@ Official code implementation for paper "PathAgent: Toward Interpretable Analysis
 
 >Jingyun Chen, Linghan Cai, Zhikang Wang, Yi Huang, Songhan Jiang, Shenjin Huang, Hongpeng Wang, Yongbing Zhang
 
-🔥 2026.12.15 - A standardized WSI agent library: [SWAN](https://github.com/G14nTDo4/SWAN)
-
-🔥 2026.10.01 - Quick start pathology agent: [Awesome-Pathology-Agents](https://github.com/G14nTDo4/Awesome-Pathology-Agents)
+🔥 News: PathAgent is now available in [SWAN](https://github.com/G14nTDo4/SWAN), alongside 5 other pathology agents.
 
 ## Overview
 
